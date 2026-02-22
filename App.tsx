@@ -17,6 +17,7 @@ import StockInput from './components/StockInput';
 import AgentCard from './components/AgentCard';
 import { DEFAULT_AGENTS } from './constants';
 import { LayoutDashboard, BrainCircuit, ShieldCheck, Gavel, RefreshCw, AlertTriangle, Settings2, Database, History, Trash2, Clock, X } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 const App: React.FC = () => {
   const [state, setState] = useState<WorkflowState>(getInitialState);
@@ -507,6 +508,7 @@ const App: React.FC = () => {
           </div>
         </div>
       )}
+      <Analytics />
     </div>
   );
 };
